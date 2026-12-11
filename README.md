@@ -14,12 +14,19 @@ UJT is the Uni Junction Transistor. It is a three-terminal device. The three ter
 Due to the existing PN junction, there will be a voltage drop. If voltage is applied to the emitter, the device will not turn on until the input voltage is less than the drop across the diode plus the drop at the variable resistance R1.
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
 4. CIRCUIT DIAGRAM
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/339c0564-7145-435b-835a-9fadd33db72d" />
+
  
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
 The UJT equivalent circuit consists of the inter-base resistance RBB divided into two portions, RB1 and RB2, with the emitter PN junction represented by a diode.
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/858c6dc9-4243-4948-a3ca-753971c54106" />
+
 6. UJT CHARACTERISTIC CURVE
 The emitter characteristic is plotted between emitter voltage VE and emitter current IE. The curve contains the cut-off region, peak point, negative resistance region, valley point and saturation region.
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/026e096a-dcdb-481f-9aa1-5e877acb42eb" />
+
  
 Reference model graph from the supplied record.
 7. PROCEDURE
@@ -38,24 +45,8 @@ Find the value of VP from the graph and calculate η. Similarly, determine the i
 Simulation Results:
 
 
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/2e425241-6570-47f9-8a65-5918645bd883" />
 
-
-For VBB = 5 V and VBB = 8 V
-VBB = 5 V		VBB = 8 V	
-VE (V)	IE (mA)	VE (V)	IE (mA)
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
 			
 			
 			
@@ -69,6 +60,7 @@ Diode voltage, VD = 3.3 − 2.8 = 0.5 V
 η = (VP − VD) / VBB
 η = (3.3 − 0.5) / 5 = 2.8 / 5 = 0.56
 Therefore, η = 0.56
+
 11. RESULT
 The characteristics of UJT were plotted and the intrinsic stand-off ratio was found.
 Intrinsic stand-off ratio, η = 0.56
